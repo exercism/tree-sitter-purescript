@@ -1,0 +1,22 @@
+================================================================================
+Named pattern in a function argument
+================================================================================
+
+f c@(Just d) = c
+
+--------------------------------------------------------------------------------
+
+(purescript
+  (function
+    (variable)
+    (patterns
+      (pat_as
+        (variable)
+        (pat_parens
+          (pat_apply
+            (pat_name
+              (constructor))
+            (pat_name
+              (variable))))))
+    (exp_name
+      (variable))))

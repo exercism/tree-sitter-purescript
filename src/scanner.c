@@ -897,7 +897,7 @@ static Result symop_marked(Symbolic type, State *state) {
     case S_IMPLICIT:
       return res_fail;
     case S_ATSIGN:
-      return finish(ATSIGN, "atsign");
+      return finish_if_valid(ATSIGN, "atsign", state);
     case S_EQUALS:
       return finish(EQUALS, "equals");
     case S_COMMENT:
